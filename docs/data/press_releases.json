@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30T03:38:21Z",
+ "as_of": "2026-12-01T11:05:13Z",
  "last_curate_at": "2026-10-29T14:48:21Z",
  "new_since_last_curate": [
   "703d4002df5f",
@@ -7,6 +7,30 @@
   "0a376f0c7bc6"
  ],
  "items": [
+  {
+   "id": "92ea26e5d448",
+   "company": "DENTSU",
+   "title": "Dentsu Launches \u201cUNITE BEYOND PLAY,\u201d Connecting Takayama Festival with Creators and Players Around the World",
+   "url": "https://www.group.dentsu.com/en/news/release/001786.html",
+   "published": "2026-12-01",
+   "summary": "Dentsu (Headquarters: Dentsu Group Inc.; Location: Minato-ku, Tokyo; President & Global CEO: Takeshi Sano) has launched \u201cUNITE BEYOND PLAY,\u201d a project that connects local culture with creators and players around the world through digital experiences. The",
+   "category": "ai_and_products",
+   "flagged": false,
+   "source": "dentsu:rss",
+   "fetched_at": "2026-12-01T11:05:19Z"
+  },
+  {
+   "id": "b2e3cdcdb93a",
+   "company": "HAVAS",
+   "title": "Havas liquidity program documents",
+   "url": "https://www.havas.com/press_release/havas-liquidity-program-documents/",
+   "published": "2026-11-30",
+   "summary": null,
+   "category": "other",
+   "flagged": false,
+   "source": "havas:rss",
+   "fetched_at": "2026-12-01T11:05:19Z"
+  },
   {
    "id": "6a1eecf506b6",
    "company": "OMC",
@@ -17,7 +41,7 @@
    "category": "other",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "d0d0ce655c0b",
@@ -29,19 +53,7 @@
    "category": "other",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
-  },
-  {
-   "id": "b2e3cdcdb93a",
-   "company": "HAVAS",
-   "title": "Havas liquidity program documents",
-   "url": "https://www.havas.com/press_release/havas-liquidity-program-documents/",
-   "published": "2026-11-23",
-   "summary": null,
-   "category": "other",
-   "flagged": false,
-   "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "e9649e879e55",
@@ -53,7 +65,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "3d471858cc5e",
@@ -65,7 +77,7 @@
    "category": "other",
    "flagged": false,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "897455e8cf12",
@@ -77,7 +89,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "ec44b6154dcf",
@@ -92,6 +104,18 @@
    "fetched_at": "2026-11-30T03:38:30Z"
   },
   {
+   "id": "ce37b5ddfe4d",
+   "company": "DENTSU",
+   "title": "Dentsu Announces Global Management Team for 2027",
+   "url": "https://www.group.dentsu.com/en/news/release/001779.html",
+   "published": "2026-11-16",
+   "summary": "Dentsu Group Inc. (Tokyo: 4324; ISIN: JP3551520004; Head Office: Minato-ku, Tokyo; President & Global CEO: Takeshi Sano; Capital: 74,609.81 million yen) today announced the composition of its Global Management Team for 2027, designed to ensure the steady",
+   "category": "other",
+   "flagged": false,
+   "source": "dentsu:rss",
+   "fetched_at": "2026-12-01T11:05:19Z"
+  },
+  {
    "id": "703d4002df5f",
    "company": "DENTSU",
    "title": "Notice of Announcement of Third Quarter FY2026 Consolidated Financial Results",
@@ -101,7 +125,7 @@
    "category": "results",
    "flagged": true,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "8b2bd4fc7b7f",
@@ -113,7 +137,7 @@
    "category": "other",
    "flagged": false,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "babb7d4f31d7",
@@ -125,7 +149,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "a04ac2651f22",
@@ -137,7 +161,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "6b60785bb3af",
@@ -149,7 +173,7 @@
    "category": "results",
    "flagged": true,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "a1816e027613",
@@ -161,7 +185,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "0a376f0c7bc6",
@@ -173,7 +197,7 @@
    "category": "m_and_a",
    "flagged": true,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "86f319ce62fd",
@@ -185,7 +209,7 @@
    "category": "results",
    "flagged": true,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "46b8a0f49996",
@@ -197,7 +221,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "22b6c7bde614",
@@ -209,7 +233,7 @@
    "category": "results",
    "flagged": true,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "b1163c4ac5f3",
@@ -221,7 +245,7 @@
    "category": "other",
    "flagged": false,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "91e471e93d3f",
@@ -233,7 +257,7 @@
    "category": "results",
    "flagged": true,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "d6c65d2e6448",
@@ -245,7 +269,7 @@
    "category": "m_and_a",
    "flagged": true,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "ffe20ed0a3f9",
@@ -257,7 +281,7 @@
    "category": "results",
    "flagged": true,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "d681974552b7",
@@ -269,7 +293,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "bf4ac27adbaa",
@@ -281,7 +305,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "ac0a4d26c9da",
@@ -293,7 +317,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "a3fd8f3a25df",
@@ -305,7 +329,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "082616e50c71",
@@ -317,7 +341,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "c2f09046dee4",
@@ -329,7 +353,7 @@
    "category": "m_and_a",
    "flagged": true,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "92c5492635b5",
@@ -341,7 +365,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "6e728b35027f",
@@ -353,7 +377,7 @@
    "category": "results",
    "flagged": true,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "451271e34ce0",
@@ -365,7 +389,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "95f76cf97a73",
@@ -377,7 +401,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "7ae508b0f7c5",
@@ -389,7 +413,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "78b9483ea266",
@@ -401,7 +425,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "585dbe9fb6c1",
@@ -413,7 +437,7 @@
    "category": "results",
    "flagged": true,
    "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "1bb092e1a0a7",
@@ -425,7 +449,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "db14ad96cb54",
@@ -437,7 +461,7 @@
    "category": "results",
    "flagged": true,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "c08bbae62c81",
@@ -449,7 +473,7 @@
    "category": "results",
    "flagged": true,
    "source": "stagwell:rss",
-   "fetched_at": "2026-11-30T03:38:31Z"
+   "fetched_at": "2026-12-01T11:05:21Z"
   },
   {
    "id": "ad93fb8e7260",
@@ -461,7 +485,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "12952fe67735",
@@ -485,7 +509,7 @@
    "category": "other",
    "flagged": false,
    "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "3f99adf8cde0",
@@ -497,7 +521,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "2309f22cebf8",
@@ -509,7 +533,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "cebd0b78c3d6",
@@ -521,7 +545,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "06a4289965e7",
@@ -533,7 +557,7 @@
    "category": "other",
    "flagged": false,
    "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "d5afd027ec2e",
@@ -545,7 +569,7 @@
    "category": "results",
    "flagged": true,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "bd14c1014f56",
@@ -557,7 +581,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "f8797be619d5",
@@ -581,7 +605,7 @@
    "category": "other",
    "flagged": false,
    "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "2a83ccf60e48",
@@ -593,7 +617,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "032233977436",
@@ -605,7 +629,7 @@
    "category": "other",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "efed794cb826",
@@ -617,7 +641,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "0e461c73575d",
@@ -629,7 +653,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "wpp:html",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "f40debfc58f0",
@@ -665,7 +689,7 @@
    "category": "other",
    "flagged": false,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "9ed0d8f6cf41",
@@ -701,7 +725,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "61cea9887409",
@@ -713,7 +737,7 @@
    "category": "other",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "f9fc701a89b4",
@@ -749,7 +773,7 @@
    "category": "m_and_a",
    "flagged": true,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "96aab5b67ab7",
@@ -761,7 +785,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "c5c01fa203c4",
@@ -773,7 +797,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "37375623f14a",
@@ -797,7 +821,7 @@
    "category": "other",
    "flagged": false,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "8b021400b5a6",
@@ -809,7 +833,7 @@
    "category": "results",
    "flagged": true,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "137897d1231d",
@@ -833,7 +857,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "616cf0fdd65c",
@@ -857,7 +881,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "49506d62af08",
@@ -881,7 +905,7 @@
    "category": "results",
    "flagged": true,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "4018bb495a98",
@@ -905,7 +929,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "33294915584e",
@@ -917,7 +941,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "2e84f63ac362",
@@ -929,7 +953,7 @@
    "category": "results",
    "flagged": true,
    "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "d0dbc8d03fbb",
@@ -941,7 +965,7 @@
    "category": "results",
    "flagged": true,
    "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "c3f441d07d72",
@@ -953,7 +977,7 @@
    "category": "m_and_a",
    "flagged": true,
    "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "70efbd023bfb",
@@ -965,7 +989,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "1d4dc31fe145",
@@ -977,7 +1001,7 @@
    "category": "results",
    "flagged": true,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "57654fda17a9",
@@ -989,7 +1013,7 @@
    "category": "other",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "540d71a23694",
@@ -1001,7 +1025,7 @@
    "category": "results",
    "flagged": true,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "f5fad9038a98",
@@ -1013,7 +1037,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "bc4ef263ac97",
@@ -1025,7 +1049,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "f8556a9e41ad",
@@ -1037,7 +1061,7 @@
    "category": "m_and_a",
    "flagged": true,
    "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "8533fd6cff20",
@@ -1049,7 +1073,7 @@
    "category": "results",
    "flagged": true,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "459926a0b452",
@@ -1061,7 +1085,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "havas:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "7c9a4e9b99a5",
@@ -1073,7 +1097,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "0d266e487a56",
@@ -1085,7 +1109,7 @@
    "category": "results",
    "flagged": true,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "6600c381686a",
@@ -1097,7 +1121,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "904caae32302",
@@ -1121,7 +1145,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "910830267147",
@@ -1133,7 +1157,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "bdab0f22f04a",
@@ -1145,7 +1169,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "9cf4bb490e67",
@@ -1157,7 +1181,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "e95ee8fba2fb",
@@ -1193,7 +1217,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "c25a87fc0094",
@@ -1217,7 +1241,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "4b17ae6fda22",
@@ -1253,7 +1277,7 @@
    "category": "leadership",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "00fe97613237",
@@ -1265,7 +1289,7 @@
    "category": "other",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "dc2c912016b7",
@@ -1277,7 +1301,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "dentsu:rss",
-   "fetched_at": "2026-11-30T03:38:30Z"
+   "fetched_at": "2026-12-01T11:05:19Z"
   },
   {
    "id": "d7a3a91fe4c1",
@@ -1289,7 +1313,7 @@
    "category": "ai_and_products",
    "flagged": false,
    "source": "publicis:html",
-   "fetched_at": "2026-11-30T03:38:26Z"
+   "fetched_at": "2026-12-01T11:05:16Z"
   },
   {
    "id": "a49517d34f41",
@@ -1301,7 +1325,7 @@
    "category": "other",
    "flagged": false,
    "source": "omnicom:json",
-   "fetched_at": "2026-11-30T03:38:29Z"
+   "fetched_at": "2026-12-01T11:05:18Z"
   },
   {
    "id": "79e24bc9d508",
