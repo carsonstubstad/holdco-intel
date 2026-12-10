@@ -1,135 +1,135 @@
 {
- "run_at": "2026-12-09T06:58:22Z",
- "runtime_ms": 35132,
- "run_id": "48247996717",
+ "run_at": "2026-12-10T10:39:20Z",
+ "runtime_ms": 40934,
+ "run_id": "48527207498",
  "sources": {
   "companies": {
    "ok": true,
    "items": 6,
    "ms": 0,
    "error": null,
-   "last_ok": "2026-12-09T06:58:22Z"
+   "last_ok": "2026-12-10T10:39:20Z"
   },
   "prices": {
    "ok": true,
    "items": 10,
-   "ms": 3092,
+   "ms": 4067,
    "error": null,
-   "last_ok": "2026-12-09T06:58:25Z"
+   "last_ok": "2026-12-10T10:39:24Z"
   },
   "press_releases:PUB": {
    "ok": true,
-   "items": 1114,
-   "ms": 6894,
+   "items": 1115,
+   "ms": 11257,
    "error": null,
-   "last_ok": "2026-12-09T06:58:32Z"
+   "last_ok": "2026-12-10T10:39:35Z"
   },
   "press_releases:OMC": {
    "ok": true,
    "items": 20,
-   "ms": 268,
+   "ms": 374,
    "error": null,
-   "last_ok": "2026-12-09T06:58:32Z"
+   "last_ok": "2026-12-10T10:39:35Z"
   },
   "press_releases:WPP": {
    "ok": true,
    "items": 12,
-   "ms": 533,
+   "ms": 461,
    "error": null,
-   "last_ok": "2026-12-09T06:58:33Z"
+   "last_ok": "2026-12-10T10:39:36Z"
   },
   "press_releases:HAVAS": {
    "ok": true,
    "items": 10,
-   "ms": 302,
+   "ms": 386,
    "error": null,
-   "last_ok": "2026-12-09T06:58:33Z"
+   "last_ok": "2026-12-10T10:39:36Z"
   },
   "press_releases:DENTSU": {
    "ok": true,
    "items": 100,
-   "ms": 949,
+   "ms": 781,
    "error": null,
-   "last_ok": "2026-12-09T06:58:34Z"
+   "last_ok": "2026-12-10T10:39:37Z"
   },
   "press_releases:STGW": {
    "ok": true,
    "items": 10,
-   "ms": 1046,
+   "ms": 425,
    "error": null,
-   "last_ok": "2026-12-09T06:58:35Z"
+   "last_ok": "2026-12-10T10:39:37Z"
   },
   "events": {
    "ok": true,
    "items": 40,
-   "ms": 9,
+   "ms": 14,
    "error": null,
-   "last_ok": "2026-12-09T06:58:35Z"
+   "last_ok": "2026-12-10T10:39:38Z"
   },
   "calendar:PUB": {
    "ok": true,
    "items": 63,
-   "ms": 1275,
+   "ms": 1898,
    "error": null,
-   "last_ok": "2026-12-09T06:58:36Z"
+   "last_ok": "2026-12-10T10:39:39Z"
   },
   "calendar:OMC": {
    "ok": true,
    "items": 13,
-   "ms": 10154,
+   "ms": 10566,
    "error": null,
-   "last_ok": "2026-12-09T06:58:46Z"
+   "last_ok": "2026-12-10T10:39:50Z"
   },
   "calendar:WPP": {
    "ok": false,
    "items": 0,
-   "ms": 196,
+   "ms": 199,
    "error": "ValueError: no year heading on the page",
    "last_ok": "2026-11-18T03:47:11Z"
   },
   "calendar:HAVAS": {
    "ok": true,
    "items": 7,
-   "ms": 10163,
+   "ms": 10170,
    "error": null,
-   "last_ok": "2026-12-09T06:58:57Z"
+   "last_ok": "2026-12-10T10:40:00Z"
   },
   "calendar:STGW": {
    "ok": true,
    "items": 25,
-   "ms": 167,
+   "ms": 215,
    "error": null,
-   "last_ok": "2026-12-09T06:58:57Z"
+   "last_ok": "2026-12-10T10:40:01Z"
   },
   "guidance": {
    "ok": true,
    "items": 32,
    "ms": 1,
    "error": null,
-   "last_ok": "2026-12-09T06:58:57Z"
+   "last_ok": "2026-12-10T10:40:01Z"
   },
   "commentary": {
    "ok": true,
    "items": 62,
-   "ms": 7,
+   "ms": 11,
    "error": null,
-   "last_ok": "2026-12-09T06:58:57Z"
+   "last_ok": "2026-12-10T10:40:01Z"
   },
   "kpis": {
    "ok": true,
    "items": 68,
-   "ms": 45,
+   "ms": 67,
    "error": null,
-   "last_ok": "2026-12-09T06:58:57Z"
+   "last_ok": "2026-12-10T10:40:01Z"
   }
  },
- "guidance_age_days": 40,
+ "guidance_age_days": 41,
  "counts": {
   "companies": 6,
   "sources_total": 17,
   "sources_ok": 16,
-  "press_releases": 120,
-  "flagged_new": 4,
+  "press_releases": 123,
+  "flagged_new": 5,
   "news": 0,
   "events_upcoming": 6
  }
