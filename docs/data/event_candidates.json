@@ -1,5 +1,20 @@
 {
- "as_of": "2026-12-11T11:41:33Z",
- "items": [],
- "new_ids": []
+ "as_of": "2026-12-12T11:55:46Z",
+ "items": [
+  {
+   "id": "d79801059c7d",
+   "company": "HAVAS",
+   "date": "2027-02-23",
+   "type": "results",
+   "title": "Full-year 2026 results",
+   "confirmed": true,
+   "source_url": "https://www.havas.com/investor-relations-shareholders/financial-and-ir-calendar-contact/",
+   "replaces": "2027-02-16",
+   "source": "calendar:havas",
+   "fetched_at": "2026-12-12T11:56:32Z"
+  }
+ ],
+ "new_ids": [
+  "d79801059c7d"
+ ]
 }
