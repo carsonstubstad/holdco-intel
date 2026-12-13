@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12T11:55:46Z",
+ "as_of": "2026-12-13T09:44:02Z",
  "items": [
   {
    "id": "d79801059c7d",
@@ -11,10 +11,8 @@
    "source_url": "https://www.havas.com/investor-relations-shareholders/financial-and-ir-calendar-contact/",
    "replaces": "2027-02-16",
    "source": "calendar:havas",
-   "fetched_at": "2026-12-12T11:56:32Z"
+   "fetched_at": "2026-12-13T09:44:41Z"
   }
  ],
- "new_ids": [
-  "d79801059c7d"
- ]
+ "new_ids": []
 }
